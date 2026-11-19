@@ -1,0 +1,310 @@
+@import '../scss/main.scss';
+
+.footerback{
+    background-color: #1c3532;
+    padding: 28px 80px;
+     
+    @media (max-width:1024px) {
+        display: none;
+    }
+}
+@media (max-width:1024px) {
+      
+}
+
+.footercontainer{
+    width: 100%;
+   
+}
+.footerflex{
+    display: flex;
+    flex-flow: row ;
+    gap: 32px;
+    align-items: center;
+    justify-content: space-between;
+}
+.footerflex1{
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+gap: 220px;
+
+}
+.footerflex2{
+    display: flex;
+    flex-flow: row ;
+    align-items: center;
+    gap: 32px;
+}
+.footerbutton{
+   @include button1;
+   padding: 12px 24px;
+   width: 89px;
+   height: 42px;
+   border-radius: 30px;
+   border: none;
+
+   @include font14;
+}
+.footerp{
+    @include font14;
+    color:#f7f7f7;
+
+}
+.position{
+    position: relative;
+   
+}
+.video1{
+    width: 100%;
+    height: 400px;
+    display: block;
+    object-fit: cover;
+}
+.text{
+    position: absolute;
+    top: 100px;
+    width: 100%;
+    right: 0;
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+
+    p{
+     color: #f7f7f7;
+        top: 0;
+        width: 100%;
+        right: 0;
+        text-align: center;
+       
+        
+    }
+   h1{
+    color: #f7f7f7;
+    text-align: center;
+        top: 0px;
+        width: 100%;
+        right: 0;
+       
+   }
+   .p1{
+    color: #f7f7f7;
+    text-align: center;  
+    top: 70px;
+    right: 0;
+    width: 100%;
+
+}
+}
+.button1{
+    color: #f8f8f8;
+    border: 1px solid white;
+    padding: 12px 24px;
+    width: 107px;
+    height: 42px;
+    background-color: transparent;
+    border-radius: 20px ;
+    margin: 50px 0px 0px 340px;
+   
+}
+.button2{
+    color: #000;
+    border: 1px solid white;
+    padding: 12px 24px;
+    width: 107px;
+    height: 42px;
+    background-color: #F7F7F7;
+    border-radius: 20px ;
+    margin: 50px 0px 0px 290px;
+   
+}
+.button3{
+    color: #f8f8f8;
+    border: 1px solid white;
+    padding: 12px 24px;
+    width: 140px;
+    height: 42px;
+    background-color: transparent;
+    border-radius: 20px ;
+   margin: 0px 0px 0px 300px;
+   
+}
+  
+.blur-div{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0, 0, 0 ,0.5);
+    display: block;
+
+}
+.button4{
+    color: #f8f8f8;
+    border: 1px solid white;
+    padding: 12px 24px;
+    width: 140px;
+    height: 42px;
+    background-color: transparent;
+    margin: 10px 0px 0px 100px;
+   
+}
+.logo{
+    position: absolute;
+     padding: 20px 64px 20px 20px;
+    bottom: 0;
+    right: 0;
+}
+.logo1{
+    position: absolute;
+     padding: 0px 30px 20px 20px;
+    bottom: 0;
+    right: 0;
+}
+
+.secondgrid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-content: center;
+.gridbox{
+    padding: 60px;
+    width: 630px;
+    height: 370px;
+}
+.grid-flex{
+    display: flex;
+    flex-flow: column;
+   align-items: center;
+}
+}
+.secondcontainer{
+    width: 100%;
+    height: 500px;
+    padding: 60px 200px;
+}
+.button5{
+    width: 167px;
+    height: 42px;
+    color: #1c3532;
+    padding: 12px 24px;
+    background-color: #fff;
+    border-color: 1px solid black;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+.secondcontainer1{
+    width: 100%;
+    height: 770px;
+    padding: 60px 120px;
+}
+
+.text1{
+    position: absolute;
+   width: 100%;
+   bottom: 7px;
+   right: 0;
+    display: flex;
+    flex-flow: row;
+    padding: 80px;
+    p{
+        color: #f7f7f7;
+           top: 0;
+           width: 100%;
+           right: 0;
+          
+          
+           
+       }
+      h1{
+       color: #f7f7f7;
+     
+           top: 0px;
+           width: 100%;
+           right: 0;
+          
+      }
+}
+.p1{
+ margin: 0px 0px 32px; 
+ }
+ .footerbutton1{
+    @include button1;
+    padding: 12px 24px;
+    width: 130px;
+    height: 42px;
+    border-radius: 30px;
+    margin-bottom: 32px;
+    border: none;
+  @include font14;
+ }
+
+.font12{
+    @include font12;
+}
+
+.container5{
+    width: 100%;
+    height: 900px;
+    padding: 100px 120px ;
+
+}
+.fourgrid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+
+.img3{
+    width: 412px;
+    height: 549px;
+    border-radius: 12px;
+}
+.font14{
+    @include font14;
+    line-height: 25px;
+    padding: 8px 0px 0px ;
+    font-weight: 600;
+    color: #000
+}
+.font26{
+    @include font26;
+    line-height: 25px;
+    padding: 12px 0px 8px 0px ;
+    font-weight: 600;
+}
+
+
+}
+.footerbutton2{
+    @include button1;
+    padding: 12px 24px;
+    width: 150px;
+    height: 42px;
+    border-radius: 30px;
+    margin: 25px 0px 0px;
+    border: none;
+  @include font14;
+ }
+
+.footerheader{
+    width: 100%;
+    height: 340px;
+    padding: 40px 80px;
+    background-color: #1c3532;
+}
+.footergrid{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 20px;
+}
+.border{
+    border-top: 1px solid white;
+}
+.font20{
+    @include font20;
+    color: #F7F7F7;
+    padding: 20px 0px 8px ;
+}
+.footerp1{
+    @include font14;
+    color:#f7f7f7;
+     padding: 8px 0px;
+}
